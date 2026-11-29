@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      body {
+        flex-direction: column;
+        justify-content: center;
+        background-color: #ffffff;
+        display: flex;
+        align-items: center;
+
+        height: 100vh;
+        margin: 0;
+      }
+      .logo-svg {
+        width: 100%;
+        max-width: 350px; /* Kích thước tối đa trên PC */
+        height: auto; /* Tự co giãn trên điện thoại */
+      }
+      .logo-text {
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+        font-size: 68px;
+        letter-spacing: -2px; /* Thu hẹp khoảng cách chữ cho giống logo */
+      }
+    </style>
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- Khung SVG chứa: SEARCH (trên) + Đường nối (giữa) + LEC (căn giữa dưới) -->
+    <svg
+      style="width: 90%; max-width: 380px; height: auto"
+      viewBox="0 0 340 155"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <!-- Định nghĩa dải màu chuyển từ Vàng (chữ E) sang Xanh dương (chữ L) cho đường nối -->
+      <defs>
+        <linearGradient id="day-noi-el" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#FBBC05" />
+          <stop offset="100%" stop-color="#4285F4" />
+        </linearGradient>
+      </defs>
+
+      <!-- === HÀNG 1: CHỮ SEARCH (Trải từ X=9 đến X=332) === -->
+      <!-- Chữ S -->
+      <path
+        d="M35 18c-3-4-8-6-14-6-7 0-12 3-12 8 0 11 28 7 28 24 0 10-9 16-20 16-9 0-16-4-20-10l8-6c3 4 7 7 12 7 6 0 10-3 10-7 0-11-28-7-28-24 0-10 9-17 21-17 8 0 15 3 19 9l-4 6z"
+        fill="#EA4335"
+      />
+      <!-- Chữ E (Chân chữ E nằm ở Y=60, X từ 55 đến 90) -->
+      <path d="M55 11h34v9H65v11h21v9H65v11h25v9H55V11z" fill="#FBBC05" />
+      <!-- Chữ A -->
+      <path
+        d="M122 11h10l19 49h-11l-4-11h-19l-4 11h-11l19-49zm11 29l-6-17-6 17h12z"
+        fill="#4285F4"
+      />
+      <!-- Chữ R -->
+      <path
+        d="M165 11h21c11 0 18 6 18 15 0 7-4 12-11 14l13 20h-12l-11-19h-8v19h-10V11zm10 9v13h10c5 0 9-3 9-7 0-4-4-6-9-6h-10z"
+        fill="#34A853"
+      />
+      <!-- Chữ C -->
+      <path
+        d="M262 24c-3-5-8-8-14-8-10 0-17 8-17 19s7 19 17 19c6 0 11-3 14-8l8 5c-5 7-13 12-22 12-16 0-27-12-27-28s11-28 27-28c9 0 17 5 22 12l-8 5z"
+        fill="#EA4335"
+      />
+      <!-- Chữ H -->
+      <path
+        d="M282 11h10v19h20V11h10v49h-10V39h-20v21h-10V11z"
+        fill="#FF8F00"
+      />
+
+      <!-- === ĐƯỜNG NỐI CHƠI CHỮ TỪ CHÂN CHỮ E (X=60, Y=60) XUỐNG ĐỈNH CHỮ L (X=104, Y=90) === -->
+      <path
+        d="M 60 60 C 60 78, 104 70, 104 90"
+        stroke="url(#day-noi-el)"
+        stroke-width="5"
+        stroke-linecap="round"
+        fill="none"
+      />
+
+      <!-- === HÀNG 2: CỤM LEC ĐƯỢC CĂN GIỮA CÂN ĐỐI (Trải từ X=99 đến X=241) === -->
+      <!-- Chữ L (Đỉnh chữ L tại X=104, Y=90 khớp chính xác với điểm cuối đường nối) -->
+      <path d="M99 90h10v40h22v9H99V90z" fill="#4285F4" />
+
+      <!-- Chữ E -->
+      <path d="M141 90h34v9h-24v11h21v9h-21v11h25v9h-35V90z" fill="#34A853" />
+
+      <!-- Chữ C -->
+      <path
+        d="M232 103c-3-5-8-8-14-8-10 0-17 8-17 19s7 19 17 19c6 0 11-3 14-8l8 5c-5 7-13 12-22 12-16 0-27-12-27-28s11-28 27-28c9 0 17 5 22 12l-8 5z"
+        fill="#9C27B0"
+      />
+    </svg>
+
+    <!-- Ô tìm kiếm nằm ngay bên dưới cụm logo -->
+    <input
+      type="text"
+      placeholder="Tìm kiếm..."
+      style="
+        margin-top: 25px;
+        width: 90%;
+        max-width: 500px;
+        padding: 12px 20px;
+        border-radius: 24px;
+        border: 2px solid #9aa0a6;
+        font-size: 16px;
+        outline: none;
+      "
+    />
+  </body>
+</html>
